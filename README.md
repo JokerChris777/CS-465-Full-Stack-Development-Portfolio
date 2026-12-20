@@ -1,6 +1,6 @@
 # CS-465-Full-Stack-Development-Portfolio
 ## October 2026 - December 2026 SNHU CS-465 Full Stack Development Portfolio
-# From Chirstopher Passerini
+# By Chirstopher Passerini
 
 ## Travlr Getaways – Full Stack Web Application (MEAN Stack)
 
